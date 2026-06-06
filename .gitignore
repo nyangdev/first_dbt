@@ -1,0 +1,13 @@
+
+target/
+dbt_packages/
+logs/
+
+.env
+
+*.key.json
+*service-account*.json
+application_default_credentials.json
+
+__pycache__/
+*.py[cod]

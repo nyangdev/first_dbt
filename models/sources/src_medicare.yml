@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: cms_medicare
+    description: "CMS Medicare public dataset for hospital cost and quality analysis."
+    database: bigquery-public-data
+    schema: cms_medicare
+    tables:
+      - name: hospital_general_info
+        description: "General hospital information and quality-related attributes from CMS Medicare."
+
+      - name: inpatient_charges_2015
+        description: "Inpatient charge and payment data by provider and diagnosis-related group."
